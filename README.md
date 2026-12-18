@@ -1,4 +1,4 @@
-# Videojuego 2D - Caverna Prismática
+# Caverna 2D
 
 **Alumno:** Otmane El Khalfaoui El Azzaby  
 **Curso:** 2.º DAM  
